@@ -1,4 +1,4 @@
-name: Generate Dark-Red Contribution Snake
+name: Generate Dark-Red Snake & Activity Pulse
 
 on:
   schedule:
@@ -17,6 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
         with:
@@ -25,7 +28,14 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=dc2626&color_dots=#161b22,#3f1518,#7f1d1d,#b91c1c,#ef4444
             dist/github-contribution-grid-snake.svg?color_snake=b91c1c&color_dots=#ebedf0,#fca5a5,#ef4444,#b91c1c,#7f1d1d
 
-      - name: Push snake SVGs to output branch
+      - name: Generate Dark-Red Activity Pulse SVG
+        run: python3 .github/scripts/gen_activity_svg.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+          OUT_PATH: dist/activity-pulse.svg
+
+      - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

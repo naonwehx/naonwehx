@@ -13,23 +13,12 @@
 <!-- Souls Observed Counter -->
 <img src="https://komarev.com/ghpvc/?username=naonwehx&label=SOULS+OBSERVED&color=7f1d1d&style=for-the-badge" alt="Souls Observed" />
 
-</div>
+<br/><br/>
 
-<br/>
+<!-- Dark-Red Contribution Pulse Graph (Auto-generated via GitHub Actions) -->
+<img src="https://raw.githubusercontent.com/naonwehx/naonwehx/output/activity-pulse.svg" width="92%" alt="naonwehx Contribution Pulse" />
 
-```text
-          †                 ⛧                 †
-                      .-----------.
-                  .-'    _____    '-.
-                .'    .-'     '-.    '.
-               /    .'    (●)    '.    \
-               \    '.    ___    .'    /
-                '.    '-.___.-'    .'
-                  '-.___________.-'
-           [ DAEMON: ONLINE ]  [ PULSE: 0 BPM ]
-```
-
-<div align="center">
+<br/><br/>
 
 ### `◈  A R S E N A L  ◈`
 
